@@ -45,7 +45,7 @@ dev = [
     # Kept to one minor version each: a newer formatter or type checker can
     # change what "clean" means, and that should arrive as a reviewed bump.
     "ruff~=0.17.5",
-    "mypy~=2.4.1",
+    "mypy>=2.4.1,<2.6.0",
     "types-PyYAML>=6.0",
     "build>=1.2",
     "twine>=6.0",
